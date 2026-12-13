@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="keyhanGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A1128"/>
+      <stop offset="50%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#6D28D9"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="64" fill="url(#keyhanGrad)"/>
+  <ellipse cx="128" cy="128" rx="92" ry="42" transform="rotate(-25 128 128)" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-opacity="0.88"/>
+  <path d="M74 96C74 82.7 84.7 72 98 72H158C171.3 72 182 82.7 182 96V144C182 157.3 171.3 168 158 168H116L84 190V168H98C84.7 168 74 157.3 74 144V96Z" fill="#FFFFFF"/>
+  <circle cx="106" cy="120" r="8" fill="#6D28D9"/>
+  <circle cx="128" cy="120" r="8" fill="#2563EB"/>
+  <circle cx="150" cy="120" r="8" fill="#0A1128"/>
+</svg>

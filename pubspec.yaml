@@ -1,0 +1,66 @@
+name: keyhan_messenger
+description: KEYHAN (کیهان) — ارتباطی فراتر از فاصله‌ها. Real-time encrypted Flutter & Firebase messenger with WebRTC audio/video calls, groups, and 24h stories.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State Management
+  flutter_riverpod: ^2.6.1
+
+  # Firebase Suite
+  firebase_core: ^3.8.1
+  firebase_auth: ^5.3.4
+  cloud_firestore: ^5.5.1
+  firebase_storage: ^12.3.7
+  firebase_messaging: ^15.1.6
+  cloud_functions: ^5.2.1
+
+  # WebRTC Real-Time Voice & Video Calls
+  flutter_webrtc: ^0.12.5+hotfix.1
+
+  # End-to-End Encryption (X25519 + HKDF-SHA256 + AES-GCM-256)
+  cryptography: ^2.7.0
+  flutter_secure_storage: ^9.2.2
+
+  # Media, Voice Recording & Playback
+  image_picker: ^1.1.2
+  file_picker: ^8.1.7
+  record: ^5.2.0
+  just_audio: ^0.9.42
+  video_player: ^2.9.2
+  cached_network_image: ^3.4.1
+  path_provider: ^2.1.5
+  permission_handler: ^11.3.1
+
+  # Notifications & Deep Links
+  flutter_local_notifications: ^18.0.1
+  app_links: ^6.3.3
+  share_plus: ^10.1.3
+
+  # UI, Typography, Icons & Persistence
+  google_fonts: ^6.2.1
+  flutter_svg: ^2.0.16
+  shared_preferences: ^2.3.5
+  intl: ^0.19.0
+  uuid: ^4.5.1
+  device_info_plus: ^11.2.0
+  shamsi_date: ^1.0.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icons/
+    - assets/stickers/
