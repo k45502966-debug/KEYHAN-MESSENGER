@@ -3,8 +3,7 @@
 
 یک پیام‌رسان واقعی، امن و تمام‌عیار با **Flutter & Dart** برای **Android** و **iOS** همراه با رمزنگاری سرتاسری (**X25519 + HKDF-SHA256 + AES-GCM-256**)، تماس صوتی و تصویری **WebRTC**، استوری ۲۴ ساعته، گروه‌ها، حالت شب/روز و پشتیبانی کامل از فارسی (RTL) و انگلیسی (LTR).
 
----
-
+RUN npm install --include=dev --no-audit --no-fund
 ## ۱. نصب Flutter
 1. به سایت رسمی [flutter.dev](https://docs.flutter.dev/get-started/install) بروید و Flutter SDK (نسخه 3.24 به بالا) را متناسب با سیستم‌عامل خود (Windows / macOS / Linux) دانلود کنید.
 2. فایل فشرده Flutter را در مسیری بدون فاصله استخراج کنید (مثلاً `C:\src\flutter`).
